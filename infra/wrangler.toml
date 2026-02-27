@@ -1,0 +1,35 @@
+# G-COMM Cloudflare Workers Configuration
+# ==========================================
+# Configurazione per il deployment su Cloudflare Workers
+# con binding al database D1 condiviso.
+
+name = "g-comm"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# D1 Database Binding — Il Database Unico Condiviso
+[[d1_databases]]
+binding = "DB"
+database_name = "g-comm-db"
+database_id = "" # Da configurare con l'ID del database D1
+
+# KV Namespace — Cache e sessioni
+# [[kv_namespaces]]
+# binding = "CACHE"
+# id = "" # Da configurare
+
+# Environment Variables
+[vars]
+ENVIRONMENT = "production"
+GLAW_MAX_EMAILS_PER_HOUR = "50"
+GLAW_MAX_CALLS_PER_HOUR = "20"
+GLAW_SENDING_WINDOW_START = "08:00"
+GLAW_SENDING_WINDOW_END = "20:00"
+GLAW_TIMEZONE = "Europe/Rome"
+
+# Secrets (da configurare con `wrangler secret put`)
+# OPENAI_API_KEY
+# RESEND_API_KEY
+# RESEND_WEBHOOK_SECRET
+# VAPI_API_KEY
+# AUTH_SECRET

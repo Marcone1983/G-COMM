@@ -1,0 +1,25 @@
+{
+  "name": "g-comm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "G-COMM: La Filiera Cognitiva Autonoma per la Comunicazione — Orchestrazione Multi-Agente (G-PRESS + G-CALL + G-LAW)",
+  "author": "Growverse (Roberto Romagnino)",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev:g-press": "pnpm --filter @g-comm/g-press dev",
+    "dev:g-call": "pnpm --filter @g-comm/g-call dev",
+    "dev:orchestrator": "pnpm --filter @g-comm/orchestrator dev",
+    "build": "pnpm -r build",
+    "build:g-press": "pnpm --filter @g-comm/g-press build",
+    "build:g-call": "pnpm --filter @g-comm/g-call build",
+    "build:orchestrator": "pnpm --filter @g-comm/orchestrator build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "db:migrate": "pnpm --filter @g-comm/shared db:migrate",
+    "db:generate": "pnpm --filter @g-comm/shared db:generate"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

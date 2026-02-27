@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "composite": true,
+    "paths": {
+      "@g-comm/shared": ["./packages/shared/src"],
+      "@g-comm/shared/*": ["./packages/shared/src/*"],
+      "@g-comm/g-press": ["./packages/g-press"],
+      "@g-comm/g-call": ["./packages/g-call/src"],
+      "@g-comm/g-call/*": ["./packages/g-call/src/*"],
+      "@g-comm/g-law": ["./packages/g-law/src"],
+      "@g-comm/g-law/*": ["./packages/g-law/src/*"],
+      "@g-comm/orchestrator": ["./packages/orchestrator/src"],
+      "@g-comm/orchestrator/*": ["./packages/orchestrator/src/*"]
+    }
+  },
+  "references": [
+    { "path": "./packages/shared" },
+    { "path": "./packages/g-press" },
+    { "path": "./packages/g-call" },
+    { "path": "./packages/g-law" },
+    { "path": "./packages/orchestrator" }
+  ],
+  "exclude": ["node_modules", "dist"]
+}
